@@ -171,12 +171,12 @@ img{
     align-items: center;
 }
 
-#contacts, #skills, #tools, #PM-tools{
+#contacts, #skills, #tools{
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
-#contacts span, #skills span, #tools span, #PM-tools span {
+#contacts span, #skills span, #tools span{
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -224,7 +224,7 @@ img{
 #personalProjects {
   border-radius: 10px;
 }
-#contacts span i, #skills span i, #tools span i, #PM-tools span i {
+#contacts span i, #skills span i, #tools span i{
   width: 16px;
   font-size: 16px;
   text-align: center;
